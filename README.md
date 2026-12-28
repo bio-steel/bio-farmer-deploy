@@ -14,14 +14,14 @@ BIOFARMER 글로벌 홈페이지(https://bio-farmer.kr)의 배포용 완본 파�
 ## 릴리즈 v2026.12.28-HD (2026-12-28 최종 갱신 13:30) — 전체 22편 1920×1080 웹 HD
 
 - Release 페이지: https://github.com/bio-steel/bio-farmer-deploy/releases/tag/v2026.12.28-HD
-- ZIP 17개 합계: **830,916,591 B (792.4 MiB)** / 압축 해제 후 사이트 **793.1 MiB** (MP4 22편 778.1 MiB + 이미지·CSS·JS·자막 15.0 MiB)
+- ZIP 17개 합계: **830,916,626 B (792.4 MiB)** / 압축 해제 후 사이트 **793.1 MiB** (MP4 22편 778.1 MiB + 이미지·CSS·JS·자막 15.0 MiB)
 - 최종 갱신 내용: ① **06 현장 실증 다큐 v3** (KO 5:52.57 · EN 5:58.63 — 10:50 풀HD 원본의 위쪽 건강한 배추밭 + 수확 배추 자르기·시식 장면, “현장의 결과는 분명했습니다.”) ② **2] 기업홍보영상 4개 국어 `현장 기록` 패널을 10:50 풀HD 원본의 위쪽 건강한(우리 처리구) 배추밭(2.0~8.6초, 198f)으로 최종 교체** — 오디오·자막·타이밍·길이 100% 동일(오디오 스트림 MD5 일치), 옛 아래쪽 노란 밭 클립 0프레임 ③ HD-01 · HD-03~06 · HD-12~17 · MERGE 스크립트만 변경(HD-02·07·08·09·10·11은 동일 SHA256).
 - 이전 갱신(오전): 전체 22편 720p 경량본 → **1920×1080 웹 HD** 재인코딩(마스터에서, 업스케일 없음 · H.264 High 30fps · AAC 128k 48kHz · `+faststart`) · 병든 밭 클립 제거 · `field-evidence-ko/en` CRF 20 · maxrate 4000k.
 - `(주)보현 철학선언문 v2`는 별도 찬조 영상으로 분리 유지 — 이 릴리즈에 포함하지 않았습니다.
 
 | # | ZIP 파일 | 크기 | SHA256 | 들어 있는 내용 |
 |---|---|---|---|---|
-| 01 | `BIOFARMER-HD-01-site-and-images.zip` | 15,037,439 B (14.34 MiB) | `b700ccdd2590565f80165865bb08ec0545a903e4ee73619e4caba8a84d57194f` | `index.html`, `robots.txt`, `sitemap.xml`, `README.md`, `HD-검증기록-2026-12-28.md`, `MERGE-field-evidence.bat`, `merge-field-evidence.sh`, `assets/css·js·img`, `assets/media/subs` — **비영상 118개** (06 v3 자막·포스터·최신 문서 반영) |
+| 01 | `BIOFARMER-HD-01-site-and-images.zip` | 15,037,474 B (14.34 MiB) | `14b91847ba2262194ace527095997ea508ab19d58fcef5a2b0daefcb0c010790` | `index.html`, `robots.txt`, `sitemap.xml`, `README.md`, `HD-검증기록-2026-12-28.md`, `MERGE-field-evidence.bat`, `merge-field-evidence.sh`, `assets/css·js·img`, `assets/media/subs` — **비영상 118개** (06 v3 자막·포스터·최신 문서 반영) |
 | 02 | `BIOFARMER-HD-02-prologue-ko-en.zip` | 49,222,238 B (46.94 MiB) | `2d5d2a9b5a8d26cc4ba52c4b08be196e3653dc3ccd9217263ac1ce3a84e7dba1` | `prologue-crisis.mp4`(1:47) · `prologue-crisis-en.mp4`(1:46) — 홍보관 1] 0편 KO·EN |
 | 03 | `BIOFARMER-HD-03-promo-ko.zip` | 41,700,732 B (39.77 MiB) | `1f284c4b652567afca60dcebbfcb057618363d4ec42a98e98b5b9c494eda30dc` | `promo-v3_2_1-ko.mp4`(4:12) — 홍보관 2] 기업홍보영상 KO (위쪽 건강한 배추밭 클립 2.0~8.6초) |
 | 04 | `BIOFARMER-HD-04-promo-en.zip` | 55,478,411 B (52.91 MiB) | `6802d3a7ac47cfbb773ffbfc3b48b49934449892b68bb1dcb26bf357a859dd21` | `promo-v3_2-en.mp4`(4:32) — 2] EN (위쪽 건강한 배추밭 클립) |
