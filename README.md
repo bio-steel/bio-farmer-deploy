@@ -15,7 +15,7 @@ BIOFARMER 글로벌 홈페이지(https://bio-farmer.kr)의 배포용 완본 파�
 ## 릴리즈 v2026.12.28-720p (2026-12-28) — 전체 23편 1280×720 웹 HD(720p) · 트래픽 −60%
 
 - Release 페이지: https://github.com/bio-steel/bio-farmer-deploy/releases/tag/v2026.12.28-720p
-- ZIP **14개** 합계: **387,669,281 B (369.71 MiB)** / 압축 해제 후 사이트 **388,383,914 B (370.39 MiB) · 153파일** (MP4 23편 369,937,603 B = 352.80 MiB + 이미지·CSS·JS·자막·문서 18,446,311 B = 17.59 MiB)
+- ZIP **14개** 합계: **387,669,315 B (369.71 MiB)** / 압축 해제 후 사이트 **388,383,998 B (370.39 MiB) · 153파일** (MP4 23편 369,937,603 B = 352.80 MiB + 이미지·CSS·JS·자막·문서 18,446,395 B = 17.59 MiB)
 - 기존 1080p HD(930,138,358 B = 887.05 MiB) 대비 **−60.2%** · 평균 782 kbps · 파일별 최대 **46,706,989 B (44.54 MiB · `field-evidence-en.mp4`)** · 23편 전부 ≤ 50 MiB → **조각 분할·MERGE 스크립트 0개**
 - **인코딩 사양**(각 1080p 마스터에서 재인코딩 · 업스케일 없음 · 기존 200 kbps 채팅본 아님):
   `libx264 preset slow · CRF 24 · maxrate 1200k · bufsize 2400k · High@L3.1 · yuv420p · g=60 · scale=1280:720:flags=lanczos · bt709 · color_range tv` + `AAC-LC 96k 48kHz 스테레오` + `+faststart`
@@ -28,7 +28,7 @@ BIOFARMER 글로벌 홈페이지(https://bio-farmer.kr)의 배포용 완본 파�
 
 | # | ZIP 파일 | 크기 | SHA256 | 들어 있는 내용 |
 |---|---|---|---|---|
-| 01 | `BIOFARMER-720p-01-site-and-images.zip` | 17,728,100 B (16.91 MiB) | `57e15e301b1c7ee5078e611553c09f8cfcf7f3ec1d17f2c07eefe09be2bd4f3e` | `index.html`, `robots.txt`, `sitemap.xml`, `README.md`, `720p-검증기록-2026-12-28.md`, **SEO 소유확인 3종**(`googlea01f797052bb2440.html`·`BingSiteAuth.xml`·`f65d46d4b3372d5f11ca562e2e2128c4.txt`), `assets/css·js·img`(포스터·`#jangsan-compare` 8장 포함), `assets/media/subs` — **비영상 130개** |
+| 01 | `BIOFARMER-720p-01-site-and-images.zip` | 17,728,134 B (16.91 MiB) | `b5e61faa1668528fd00be69f1a4710dd1f05616521101be628ede2212d50152b` | `index.html`, `robots.txt`, `sitemap.xml`, `README.md`, `720p-검증기록-2026-12-28.md`, **SEO 소유확인 3종**(`googlea01f797052bb2440.html`·`BingSiteAuth.xml`·`f65d46d4b3372d5f11ca562e2e2128c4.txt`), `assets/css·js·img`(포스터·`#jangsan-compare` 8장 포함), `assets/media/subs` — **비영상 130개** |
 | 02 | `BIOFARMER-720p-02-prologue-ko-en.zip` | 24,289,803 B (23.16 MiB) | `4626f116a49e8bbbeae01a0fd67bdf486848fb6d742f1f03182e0cb79c107f07` | `prologue-crisis.mp4`(1:47 · 11.66 MiB) · `prologue-crisis-en.mp4`(1:46 · 11.51 MiB) — 홍보관 1] 0편 KO·EN |
 | 03 | `BIOFARMER-720p-03-promo-ko.zip` | 20,805,530 B (19.84 MiB) | `06f1c0399e4f7f5dbae9e65bbde66da055c57dd8747886dae1b09b4cde127de6` | `promo-v3_2_1-ko.mp4`(4:12 · 19.84 MiB) — 홍보관 3] 기업홍보영상 KO |
 | 04 | `BIOFARMER-720p-04-promo-en.zip` | 25,290,652 B (24.12 MiB) | `0768813d20951421abc69c5bfa01f01468b5e1cb20bf581fcd3d420893136da1` | `promo-v3_2-en.mp4`(4:32 · 24.12 MiB) — 3] EN |
