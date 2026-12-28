@@ -11,17 +11,18 @@ BIOFARMER 글로벌 홈페이지(https://bio-farmer.kr)의 배포용 완본 파�
 > 각 ZIP은 **단독으로 압축이 풀리는 정상 .zip** 이며 분할 조각(.z01/.part1)이 아닙니다. `field-evidence-ko/en.mp4`만 업로드 한도(64 MiB) 때문에 3조각(`.mp4.part1~3`)으로 나뉘어 있고, `MERGE-field-evidence.bat`이 `copy /b`로 바이트 그대로 복원합니다.
 > 병합 후 조각 6개(`assets/media/field-evidence-*.mp4.part1~3`)는 지워도 됩니다(배치 파일이 Y/N로 물어봅니다).
 
-## 릴리즈 v2026.12.28-HD (2026-12-28 최종 갱신 13:30) — 전체 22편 1920×1080 웹 HD
+## 릴리즈 v2026.12.28-HD (2026-12-28 최종 갱신 15:20 · v3.1) — 전체 22편 1920×1080 웹 HD
 
 - Release 페이지: https://github.com/bio-steel/bio-farmer-deploy/releases/tag/v2026.12.28-HD
-- ZIP 17개 합계: **830,916,641 B (792.4 MiB)** / 압축 해제 후 사이트 **793.1 MiB** (MP4 22편 778.1 MiB + 이미지·CSS·JS·자막 15.0 MiB)
-- 최종 갱신 내용: ① **06 현장 실증 다큐 v3** (KO 5:52.57 · EN 5:58.63 — 10:50 풀HD 원본의 위쪽 건강한 배추밭 + 수확 배추 자르기·시식 장면, “현장의 결과는 분명했습니다.”) ② **2] 기업홍보영상 4개 국어 `현장 기록` 패널을 10:50 풀HD 원본의 위쪽 건강한(우리 처리구) 배추밭(2.0~8.6초, 198f)으로 최종 교체** — 오디오·자막·타이밍·길이 100% 동일(오디오 스트림 MD5 일치), 옛 아래쪽 노란 밭 클립 0프레임 ③ HD-01 · HD-03~06 · HD-12~17 · MERGE 스크립트만 변경(HD-02·07·08·09·10·11은 동일 SHA256).
+- ZIP 17개 합계: **829,517,232 B (791.1 MiB)** / 압축 해제 후 사이트 **791.7 MiB** (MP4 22편 776.7 MiB + 이미지·CSS·JS·자막 15.0 MiB)
+- 최종 갱신 내용(15:20 · v3.1): **06 현장 실증 다큐 v3.1** — `1:44` **현장 저울 실측** 비트의 저울 단위를 **kg으로 통일**(① `4.5 kg대` · ② `4,042 g` → **`4.04 kg`**, 캡션 `계기판 4,042 g → 약 4.0 kg`)하고, 우측 **TELTRON CLEAN-Q 계측 영상을 수확한 배추를 반으로 갈라 결구가 꽉 찬 단면**(10:50 풀HD 원본 204.0초 컷 · `ev-head.mp4`)으로 교체 · 배지 `결구 단면 · 77일차 수확` · 오디오·길이·타이밍 100% 동일(마스터 오디오 스트림 `-c:a copy` · 오디오 MD5 일치 · KO 5:52.57 / EN 5:58.63) · `content.py` 저울 실측 ② `4.04 kg` 동기화 · **재포장 ZIP: HD-01 · HD-12~17** (HD-02~11은 내용 동일 · SHA256 동일).
+- 이전 갱신(13:30 · v3): ① **06 현장 실증 다큐 v3** (10:50 풀HD 원본의 위쪽 건강한 배추밭 + 수확 배추 자르기·시식 장면, “현장의 결과는 분명했습니다.”) ② **2] 기업홍보영상 4개 국어 `현장 기록` 패널을 위쪽 건강한(우리 처리구) 배추밭(2.0~8.6초, 198f)으로 최종 교체** — 오디오·자막·타이밍·길이 100% 동일, 옛 아래쪽 노란 밭 클립 0프레임.
 - 이전 갱신(오전): 전체 22편 720p 경량본 → **1920×1080 웹 HD** 재인코딩(마스터에서, 업스케일 없음 · H.264 High 30fps · AAC 128k 48kHz · `+faststart`) · 병든 밭 클립 제거 · `field-evidence-ko/en` CRF 20 · maxrate 4000k.
 - `(주)보현 철학선언문 v2`는 별도 찬조 영상으로 분리 유지 — 이 릴리즈에 포함하지 않았습니다.
 
 | # | ZIP 파일 | 크기 | SHA256 | 들어 있는 내용 |
 |---|---|---|---|---|
-| 01 | `BIOFARMER-HD-01-site-and-images.zip` | 15,037,489 B (14.34 MiB) | `4c1e79e4428c928c66caedd7349028b9e4191c019553e39769351f7905972f99` | `index.html`, `robots.txt`, `sitemap.xml`, `README.md`, `HD-검증기록-2026-12-28.md`, `MERGE-field-evidence.bat`, `merge-field-evidence.sh`, `assets/css·js·img`, `assets/media/subs` — **비영상 118개** (06 v3 자막·포스터·최신 문서 반영) |
+| 01 | `BIOFARMER-HD-01-site-and-images.zip` | 15,038,945 B (14.34 MiB) | `2970b97e4271356b9faa84fc442bed15686640bceec48ebb7b87cd6c16e78dfd` | `index.html`, `robots.txt`, `sitemap.xml`, `README.md`, `HD-검증기록-2026-12-28.md`, `MERGE-field-evidence.bat`, `merge-field-evidence.sh`, `assets/css·js·img`, `assets/media/subs` — **비영상 118개** (06 v3.1 · `content.py` 저울 4.04 kg · 최신 문서·MERGE SHA 반영) |
 | 02 | `BIOFARMER-HD-02-prologue-ko-en.zip` | 49,222,238 B (46.94 MiB) | `2d5d2a9b5a8d26cc4ba52c4b08be196e3653dc3ccd9217263ac1ce3a84e7dba1` | `prologue-crisis.mp4`(1:47) · `prologue-crisis-en.mp4`(1:46) — 홍보관 1] 0편 KO·EN |
 | 03 | `BIOFARMER-HD-03-promo-ko.zip` | 41,700,732 B (39.77 MiB) | `1f284c4b652567afca60dcebbfcb057618363d4ec42a98e98b5b9c494eda30dc` | `promo-v3_2_1-ko.mp4`(4:12) — 홍보관 2] 기업홍보영상 KO (위쪽 건강한 배추밭 클립 2.0~8.6초) |
 | 04 | `BIOFARMER-HD-04-promo-en.zip` | 55,478,411 B (52.91 MiB) | `6802d3a7ac47cfbb773ffbfc3b48b49934449892b68bb1dcb26bf357a859dd21` | `promo-v3_2-en.mp4`(4:32) — 2] EN (위쪽 건강한 배추밭 클립) |
@@ -32,12 +33,12 @@ BIOFARMER 글로벌 홈페이지(https://bio-farmer.kr)의 배포용 완본 파�
 | 09 | `BIOFARMER-HD-09-philosophy-ko-en.zip` | 60,100,191 B (57.32 MiB) | `7566b70b7b6de98b582a559e276bb60edd42786237043043a0035d51aa051af1` | `philosophy-ko.mp4`(2:12) · `philosophy-en.mp4`(2:12) — 03 철학·기술 매니페스토 KO·EN |
 | 10 | `BIOFARMER-HD-10-products-a.zip` | 47,381,574 B (45.19 MiB) | `200507b4fdda591eba4f32980a87f8eac0138d787176aa85fffa9c3fad9bb609` | 제품 1분 영상 5편: `prod-acid` `prod-salt` `prod-water` `prod-guard` `prod-seed` |
 | 11 | `BIOFARMER-HD-11-products-b.zip` | 48,505,200 B (46.26 MiB) | `4d639182b4b7f408a2ee86bc66d34749010c73f3f97c7fb8696159c5963a6b79` | 제품 1분 영상 5편: `prod-root` `prod-growth` `prod-leaf` `prod-heading` `prod-recovery` |
-| 12 | `BIOFARMER-HD-12-field-evidence-ko-part1of3.zip` | 46,490,411 B (44.34 MiB) | `13d9c612386c26da1543830c91f791fcba57d9750b3966808a00655bb3577069` | `assets/media/field-evidence-ko.mp4.part1` — 06 현장 실증 다큐 v3 KO (5:52) **1/3 조각** |
-| 13 | `BIOFARMER-HD-13-field-evidence-ko-part2of3.zip` | 46,490,411 B (44.34 MiB) | `bf9b5410c7c6cfc154f4dcde8be77da064d060ba766a2f187832e8fe4e40625e` | `assets/media/field-evidence-ko.mp4.part2` — 06 현장 실증 다큐 v3 KO **2/3 조각** |
-| 14 | `BIOFARMER-HD-14-field-evidence-ko-part3of3.zip` | 46,490,409 B (44.34 MiB) | `198c8a65ab119babaf898823cad078d3da7cbb4b8f60f153ea31dfaaba14a5c4` | `assets/media/field-evidence-ko.mp4.part3` — 06 현장 실증 다큐 v3 KO **3/3 조각** |
-| 15 | `BIOFARMER-HD-15-field-evidence-en-part1of3.zip` | 47,667,361 B (45.46 MiB) | `d43c7802e1962100c00e551224b4062b289c09854d2514222e40c025786332a2` | `assets/media/field-evidence-en.mp4.part1` — 06 현장 실증 다큐 v3 EN (5:58) **1/3 조각** |
-| 16 | `BIOFARMER-HD-16-field-evidence-en-part2of3.zip` | 47,667,361 B (45.46 MiB) | `a2d9969394e2a3136fa6a4eaffc1f3c57b313311f063b76603d9ae546c23fad8` | `assets/media/field-evidence-en.mp4.part2` — 06 현장 실증 다큐 v3 EN **2/3 조각** |
-| 17 | `BIOFARMER-HD-17-field-evidence-en-part3of3.zip` | 47,667,360 B (45.46 MiB) | `40b3b6a6df0068ed43591cd1aaedcfb6e64d4a19c6b8f32d9c21942d20c17a40` | `assets/media/field-evidence-en.mp4.part3` — 06 현장 실증 다큐 v3 EN **3/3 조각** |
+| 12 | `BIOFARMER-HD-12-field-evidence-ko-part1of3.zip` | 46,281,024 B (44.14 MiB) | `3221b6380b603f87e0438e9ad78c9c5048c57185533521844e5e6047d87a89b6` | `assets/media/field-evidence-ko.mp4.part1` — 06 현장 실증 다큐 v3.1 KO (5:52) **1/3 조각** |
+| 13 | `BIOFARMER-HD-13-field-evidence-ko-part2of3.zip` | 46,281,024 B (44.14 MiB) | `bcaa25e492a95a28c0f92f6b20fc6f86239bd54392ba0ba4734fb2d11e772305` | `assets/media/field-evidence-ko.mp4.part2` — 06 현장 실증 다큐 v3.1 KO **2/3 조각** |
+| 14 | `BIOFARMER-HD-14-field-evidence-ko-part3of3.zip` | 46,281,023 B (44.14 MiB) | `0fb9d03b31ea741c8ee58b49317c77d1be78381608c1cd0466422f8a89d31ead` | `assets/media/field-evidence-ko.mp4.part3` — 06 현장 실증 다큐 v3.1 KO **3/3 조각** |
+| 15 | `BIOFARMER-HD-15-field-evidence-en-part1of3.zip` | 47,409,793 B (45.21 MiB) | `83cb05901a851861ab73b7966cf7fc21a3473dd2371467a894a69fae5cbcab88` | `assets/media/field-evidence-en.mp4.part1` — 06 현장 실증 다큐 v3.1 EN (5:58) **1/3 조각** |
+| 16 | `BIOFARMER-HD-16-field-evidence-en-part2of3.zip` | 47,409,793 B (45.21 MiB) | `04769c4a00c1bad383e82244518d31acd426215a65f8254009772dfee02258b2` | `assets/media/field-evidence-en.mp4.part2` — 06 현장 실증 다큐 v3.1 EN **2/3 조각** |
+| 17 | `BIOFARMER-HD-17-field-evidence-en-part3of3.zip` | 47,409,791 B (45.21 MiB) | `27fd7ba85dc79c2a71a7991b46b1454307375d03be4a2988df4901754468397c` | `assets/media/field-evidence-en.mp4.part3` — 06 현장 실증 다큐 v3.1 EN **3/3 조각** |
 
 다운로드 직링크 (전부 같은 규칙): `https://github.com/bio-steel/bio-farmer-deploy/releases/download/v2026.12.28-HD/<ZIP 파일명>`
 
@@ -45,10 +46,10 @@ BIOFARMER 글로벌 홈페이지(https://bio-farmer.kr)의 배포용 완본 파�
 
 | 병합 결과 파일 | 크기 | SHA256 |
 |---|---|---|
-| `assets/media/field-evidence-ko.mp4` | 139,470,697 B (133.01 MiB) | `65571c2cbc6fc2d5415359a744b86adc39b1ed27343950f6173dab0f317404e1` |
-| `assets/media/field-evidence-en.mp4` | 143,001,548 B (136.38 MiB) | `c79f9fec790054b71479bf40a0d58a3c43e8a0b3a0662e6f3e06f76b99cdb8e8` |
+| `assets/media/field-evidence-ko.mp4` | 138,842,537 B (132.41 MiB) | `e143bcc4cd4863608666886dd2a7dd4a5beb0e5d3386c9d6720f41340fe3c884` |
+| `assets/media/field-evidence-en.mp4` | 142,228,843 B (135.64 MiB) | `f89251de3e9a58dfdf51434509a02cc153c64a6aba636ee4cffa708b1b5b5f18` |
 
-조각 SHA256: ko p1 `b596c84b4e5241ee8507fe8436c410050d4a92a53bdaf5229e5d94740baacd80` · p2 `70194251dee1598ce642b323f7fc6c4356c1dcde5470f48bd29e0698b23b714f` · p3 `213059e05224bb6c69b973af616515de13b8b114e0b2818af1ad374f7aa1ca23` / en p1 `bd83efe6dc89025406bc2c63814ca82eaf513e86d5f2950875be7e42ca7ab913` · p2 `49de349c746cd8f2814bc3d6c51f2e238a3aeeae49a495eb68bbe1deef1944ea` · p3 `48820678b022732ba417184b05d373a678fef4e38c0da8e8a32c0261dcce2ffb`
+조각 SHA256: ko p1 `e03fe2ff3a30f6489f7f985107417e45b8fdb4837b2e547d88a2469f96228827` · p2 `7a81cc88f8b77d9d253b7e9646b4ed1dec6ad8105fe329145daba7f2834ddc34` · p3 `982260dc82c93f8e0a4d1485d406f4dc428d9bfa67aa85827e354dca432de277` / en p1 `539cb6a95d08464491521c79480ae15eed9be8aad3834fd2f8e6b4d9c66acf99` · p2 `334af85fbd873d2cfd9dd8e6529d360ee2669ff5a4ed1e1231b06463c63a62e8` · p3 `7fb1af41191f848828c41a72d781e8e8177de0f71b93ec1987b82e890c23243d`
 
 ### 압축을 풀면 생기는 구조 (`/www` 기준)
 
