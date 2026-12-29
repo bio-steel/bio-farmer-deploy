@@ -12,10 +12,10 @@ BIOFARMER 글로벌 홈페이지(https://bio-farmer.kr)의 배포용 완본 파�
 > - **SEO 소유확인 파일 3종**은 01 ZIP 루트에 들어 있어 `/www` 루트에 그대로 풀립니다 — `https://bio-farmer.kr/googlea01f797052bb2440.html` · `/BingSiteAuth.xml` · `/f65d46d4b3372d5f11ca562e2e2128c4.txt`.
 > - 1080p HD 판(904 MiB · 19 ZIP · MERGE 2개)은 백업 릴리즈 **`v2026.12.28-HD`** 에 그대로 보존되어 있습니다(손대지 않음).
 
-## 릴리즈 v2026.12.28-720p (2026-12-28) — 전체 23편 1280×720 웹 HD(720p) · 트래픽 −60%
+## 릴리즈 v2026.12.28-720p (2026-12-28 · ZIP-01 2026-12-29 갱신) — 전체 23편 1280×720 웹 HD(720p) · 트래픽 −60% · 전 영상 외부 재생 바(안 겹침)
 
 - Release 페이지: https://github.com/bio-steel/bio-farmer-deploy/releases/tag/v2026.12.28-720p
-- ZIP **14개** 합계: **387,669,315 B (369.71 MiB)** / 압축 해제 후 사이트 **388,383,998 B (370.39 MiB) · 153파일** (MP4 23편 369,937,603 B = 352.80 MiB + 이미지·CSS·JS·자막·문서 18,446,395 B = 17.59 MiB)
+- ZIP **14개** 합계: **387,680,994 B (369.72 MiB)** / 압축 해제 후 사이트 **388,450,772 B (370.46 MiB) · 153파일** (MP4 23편 369,937,603 B = 352.80 MiB + 이미지·CSS·JS·자막·문서 18,513,169 B = 17.66 MiB)
 - 기존 1080p HD(930,138,358 B = 887.05 MiB) 대비 **−60.2%** · 평균 782 kbps · 파일별 최대 **46,706,989 B (44.54 MiB · `field-evidence-en.mp4`)** · 23편 전부 ≤ 50 MiB → **조각 분할·MERGE 스크립트 0개**
 - **인코딩 사양**(각 1080p 마스터에서 재인코딩 · 업스케일 없음 · 기존 200 kbps 채팅본 아님):
   `libx264 preset slow · CRF 24 · maxrate 1200k · bufsize 2400k · High@L3.1 · yuv420p · g=60 · scale=1280:720:flags=lanczos · bt709 · color_range tv` + `AAC-LC 96k 48kHz 스테레오` + `+faststart`
@@ -23,12 +23,13 @@ BIOFARMER 글로벌 홈페이지(https://bio-farmer.kr)의 배포용 완본 파�
 - **내용은 HD 판(v3.3)과 동일**:
   - `01 홍보관` 4편 체제(사용자 확정 순서): **1] 글로벌 기후재난과 식량위기 (KO·EN) → 2] 탐사 보고서 「땅이 굶고 있다」 (4:30 · KO · 100% 공식 통계) → 3] 바이오파머는 가용화기술이다 (KO·EN·ES·ZH) → 4] 바이오파머 실무가이드 (KO·EN)** · 선택 카드 2×2 그리드 · `VideoObject` **23개** · `#jangsan-compare` 8장 대조 · SEO 소유확인 3종 · `sitemap.xml` lastmod **2026-12-28**
   - `06 현장 실증` 다큐 v3.2: KO 6:26.07(11,582f) / EN 6:35.83(11,875f) — 미처리구(반쪽 시들음병) vs 바이오파머 처리군 10장 대조 · “현장의 결과는 분명했습니다.” 결론 카드 · 저울 kg 통일 · 결구 단면
-  - `index.html`·CSS·JS·이미지·자막·**SEO 소유확인 3종**·`sitemap.xml`(lastmod 2026-12-28)은 HD 판과 **바이트 동일**(수정 없음) — 바뀐 것은 MP4 23편과 문서(README·720p-검증기록)뿐입니다.
+  - (2026-12-28 기준) `index.html`·CSS·JS·이미지·자막·**SEO 소유확인 3종**·`sitemap.xml`(lastmod 2026-12-28)은 HD 판과 **바이트 동일**이었고, 바뀐 것은 MP4 23편과 문서뿐이었습니다. → **2026-12-29 갱신에서 `index.html`·`assets/css/style.css`·`assets/js/app.js` 만 외부 재생 바용으로 다시 바뀌었습니다**(이미지·자막·SEO 3종·sitemap·robots·MP4·ZIP-02~14 는 그대로).
+- **2026-12-29 갱신 — ZIP-01 한 개만 재포장·재업로드(`--clobber`)**: 전 영상 **「안 겹치는」 외부 재생 바** 적용 — 크롬·엣지 네이티브 `<video controls>` 오버레이(하단 ~48px, 자막·하단 문구를 가리던 회색 바)를 없애고, 영상은 `.vp-stage`(`object-fit:contain` · 16:9) · 재생 바는 영상 **바로 아래** 별도 행 `.vp-bar`(재생/일시정지 · 경과/전체 시간 · 시킹 · 음소거 · CC · 전체화면)로 23편 전부 교체했습니다. 전체화면은 `.vp` 전체를 감쌉니다. 바뀐 파일은 `index.html`·`assets/css/style.css`·`assets/js/app.js`·`README.md`·`720p-검증기록-2026-12-28.md` 뿐이며 **MP4 23편 MD5 23/23 동일(재인코딩 0)** · **ZIP-02~14 SHA256 그대로** 입니다.
 - **참고**: 김도원 과장님 통화(카페24 저용량 호스팅 트래픽)에 따라 1080p HD → 720p로 낮춘 판입니다. `(주)보현 철학선언문 v2`는 찬조 영상으로 분리 유지(이 릴리즈 비포함).
 
 | # | ZIP 파일 | 크기 | SHA256 | 들어 있는 내용 |
 |---|---|---|---|---|
-| 01 | `BIOFARMER-720p-01-site-and-images.zip` | 17,728,134 B (16.91 MiB) | `b5e61faa1668528fd00be69f1a4710dd1f05616521101be628ede2212d50152b` | `index.html`, `robots.txt`, `sitemap.xml`, `README.md`, `720p-검증기록-2026-12-28.md`, **SEO 소유확인 3종**(`googlea01f797052bb2440.html`·`BingSiteAuth.xml`·`f65d46d4b3372d5f11ca562e2e2128c4.txt`), `assets/css·js·img`(포스터·`#jangsan-compare` 8장 포함), `assets/media/subs` — **비영상 130개** |
+| 01 | `BIOFARMER-720p-01-site-and-images.zip` | 17,739,813 B (16.92 MiB) | `8d6782e936c7396e2f439bb5e36afc5ce0463979825b2711518c93a34d1bca95` | `index.html`, `robots.txt`, `sitemap.xml`, `README.md`, `720p-검증기록-2026-12-28.md`, **SEO 소유확인 3종**(`googlea01f797052bb2440.html`·`BingSiteAuth.xml`·`f65d46d4b3372d5f11ca562e2e2128c4.txt`), `assets/css·js·img`(포스터·`#jangsan-compare` 8장 포함), `assets/media/subs` — **비영상 130개** · **2026-12-29 외부 재생 바(.vp/.vp-bar) 반영** |
 | 02 | `BIOFARMER-720p-02-prologue-ko-en.zip` | 24,289,803 B (23.16 MiB) | `4626f116a49e8bbbeae01a0fd67bdf486848fb6d742f1f03182e0cb79c107f07` | `prologue-crisis.mp4`(1:47 · 11.66 MiB) · `prologue-crisis-en.mp4`(1:46 · 11.51 MiB) — 홍보관 1] 0편 KO·EN |
 | 03 | `BIOFARMER-720p-03-promo-ko.zip` | 20,805,530 B (19.84 MiB) | `06f1c0399e4f7f5dbae9e65bbde66da055c57dd8747886dae1b09b4cde127de6` | `promo-v3_2_1-ko.mp4`(4:12 · 19.84 MiB) — 홍보관 3] 기업홍보영상 KO |
 | 04 | `BIOFARMER-720p-04-promo-en.zip` | 25,290,652 B (24.12 MiB) | `0768813d20951421abc69c5bfa01f01468b5e1cb20bf581fcd3d420893136da1` | `promo-v3_2-en.mp4`(4:32 · 24.12 MiB) — 3] EN |
@@ -70,6 +71,13 @@ BIOFARMER 글로벌 홈페이지(https://bio-farmer.kr)의 배포용 완본 파�
 - 14개 ZIP 추출 시뮬레이션 → **153파일 트리 = `website/`와 1:1 SHA256 일치**(누락·추가·불일치 0).
 - 비로그인 다운로드: `curl -sI -L` 전 ZIP **HTTP 200 OK** + Content-Length 일치 · 익명 다운로드 **SHA256 14/14 일치**.
 - 화질: 전 구간 SSIM Y 0.9734~0.9914 · 1:1 크롭 육안 대조 — `720p-crop-field-evidence-ko.png` · `720p-crop-agri-truth-docu.png`.
+
+### 검증 (2026-12-29 갱신 — 외부 재생 바)
+
+- `site-work/verify_videobar.py` → **PASS(실패 0)** (`website-captures-v3/videobar-qa-report.json`): `<video>` 23개 전부 네이티브 `controls` **0** · `.vp`/`.vp-bar`/`.vp-stage`/`.vp-seek`/`.vp-cc` 각 23 · 교차 브랜드 0 · MP4 23편 MD5 23/23 일치.
+- Playwright **1440×900 · 1280×720 · 390×844 × 23영상 = 69회 측정 실패 0**: `object-fit:contain` · 16:9 · **`bar.top − video.bottom = 0px`** · **겹침 0px** · 오른쪽 잘림 0px · 영상 하단 48px 띠 `elementFromPoint` 전부 `VIDEO`(오버레이 0) · 가로 넘침 0 · 콘솔/페이지 에러 0. 재생 `0:08~0:09` 실측에서 하단 자막 완전 노출 · 프레임 클릭/버튼 재생·일시정지 · 시킹 · 음소거 · CC · 키보드 Enter · 전체화면 `.vp` · KO↔EN 라벨 정상.
+- ZIP-01 재업로드 후 비로그인 `curl -sI -L` **HTTP/2 200 OK** · Content-Length 17,739,813 B 일치 · 익명 다운로드 **SHA256 `8d6782e9…ca95` 일치** · 압축 해제 내용 = `website/` 비영상 130개 1:1 SHA256 일치. ZIP-02~14 13개는 SHA256 그대로(손대지 않음).
+- 스크린샷: `website-captures-v3/PC1440_01_파머_재생중_안가림.png` · `MOBILE390_01_파머_재생중_안가림.png` · `MINIAPP390_01_파머_재생중_안가림.png` · `PC1440_05_제품_salt_재생중_안가림.png` · `PC1440_06_현장실증_재생중_안가림.png` · `PC1440_01_파머_전체화면_바.png`.
 
 ## 이전 릴리즈 (백업 — 그대로 보존 · 손대지 않음)
 
