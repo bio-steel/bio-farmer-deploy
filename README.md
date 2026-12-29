@@ -15,7 +15,7 @@ BIOFARMER 글로벌 홈페이지(https://bio-farmer.kr)의 배포용 완본 파�
 ## 릴리즈 v2026.12.28-720p (2026-12-28 · ZIP-01·10·11 2026-12-29 5차 갱신) — 전체 23편 1280×720 웹 HD(720p) · 트래픽 −60% · 전 영상 외부 재생 바(안 겹침) · 이중 자막(CC 강제 켜짐) 수정 · 전 영상 포스터 23장 개별 교체(8K 마스터) · 공식 고정 워드마크 로고 BIOFARMER® · 5탭 다이어트 · 제품 공식 통 8편 교체
 
 - Release 페이지: https://github.com/bio-steel/bio-farmer-deploy/releases/tag/v2026.12.28-720p
-- ZIP **14개** 합계: **390,670,073 B (372.57 MiB)** / 압축 해제 후 사이트 **391,350,197 B (373.22 MiB) · 155파일** (MP4 23편 369,779,220 B = 352.65 MiB + 이미지·CSS·JS·자막·문서 21,570,977 B = 20.57 MiB; 그중 포스터 23장 = 5.55 MiB · 8K 마스터 7680×4320에서 1280×720 q84로 내림 · 공식 로고 PNG 2장 89,706 B)
+- ZIP **14개** 합계: **390,670,326 B (372.57 MiB)** / 압축 해제 후 사이트 **391,350,450 B (373.22 MiB) · 155파일** (MP4 23편 369,779,220 B = 352.65 MiB + 이미지·CSS·JS·자막·문서 21,570,977 B = 20.57 MiB; 그중 포스터 23장 = 5.55 MiB · 8K 마스터 7680×4320에서 1280×720 q84로 내림 · 공식 로고 PNG 2장 89,706 B)
 - 기존 1080p HD(930,138,358 B = 887.05 MiB) 대비 **−60.2%** · 평균 782 kbps · 파일별 최대 **46,706,989 B (44.54 MiB · `field-evidence-en.mp4`)** · 23편 전부 ≤ 50 MiB → **조각 분할·MERGE 스크립트 0개**
 - **인코딩 사양**(각 1080p 마스터에서 재인코딩 · 업스케일 없음 · 기존 200 kbps 채팅본 아님):
   `libx264 preset slow · CRF 24 · maxrate 1200k · bufsize 2400k · High@L3.1 · yuv420p · g=60 · scale=1280:720:flags=lanczos · bt709 · color_range tv` + `AAC-LC 96k 48kHz 스테레오` + `+faststart`
@@ -37,7 +37,7 @@ BIOFARMER 글로벌 홈페이지(https://bio-farmer.kr)의 배포용 완본 파�
 
 | # | ZIP 파일 | 크기 | SHA256 | 들어 있는 내용 |
 |---|---|---|---|---|
-| 01 | `BIOFARMER-720p-01-site-and-images.zip` | **20,887,275 B (19.92 MiB)** | `e1e51f97e329487706826e39f8f342f7fd5e46fb1694cbb2e450361a6f541ed9` | `index.html`, `robots.txt`, `sitemap.xml`, `README.md`, `720p-검증기록-2026-12-28.md`, **SEO 소유확인 3종**(`googlea01f797052bb2440.html`·`BingSiteAuth.xml`·`f65d46d4b3372d5f11ca562e2e2128c4.txt`), `assets/css·js·img`(포스터 23장 · **공식 로고 PNG 2장** · `#jangsan-compare` 8장 포함), `assets/media/subs` — **비영상 132개** · **2026-12-29 5차: 5탭 다이어트(01 홍보관·02 철학·기술·03 제품 10종·04 현장 실증·05 FAQ·문의, 개요·정책·경제성·M1~M6 삭제) + 곡물자급률 22.2%·식량자급률 49.0% 한 줄 유지 + 4차 로고·포스터·외부 재생 바·CC 기본 OFF 포함** |
+| 01 | `BIOFARMER-720p-01-site-and-images.zip` | **20,887,528 B (19.92 MiB)** | `7100566ca2fb63a9dd0ce5487b02a3d22fe3a1a8d7338073d556062fcc476d98` | `index.html`, `robots.txt`, `sitemap.xml`, `README.md`, `720p-검증기록-2026-12-28.md`, **SEO 소유확인 3종**(`googlea01f797052bb2440.html`·`BingSiteAuth.xml`·`f65d46d4b3372d5f11ca562e2e2128c4.txt`), `assets/css·js·img`(포스터 23장 · **공식 로고 PNG 2장** · `#jangsan-compare` 8장 포함), `assets/media/subs` — **비영상 132개** · **2026-12-29 5차: 5탭 다이어트(01 홍보관·02 철학·기술·03 제품 10종·04 현장 실증·05 FAQ·문의, 개요·정책·경제성·M1~M6 삭제) + 곡물자급률 22.2%·식량자급률 49.0% 한 줄 유지 + 4차 로고·포스터·외부 재생 바·CC 기본 OFF 포함** |
 | 02 | `BIOFARMER-720p-02-prologue-ko-en.zip` | 24,289,803 B (23.16 MiB) | `4626f116a49e8bbbeae01a0fd67bdf486848fb6d742f1f03182e0cb79c107f07` | `prologue-crisis.mp4`(1:47 · 11.66 MiB) · `prologue-crisis-en.mp4`(1:46 · 11.51 MiB) — 홍보관 1] 0편 KO·EN |
 | 03 | `BIOFARMER-720p-03-promo-ko.zip` | 20,805,530 B (19.84 MiB) | `06f1c0399e4f7f5dbae9e65bbde66da055c57dd8747886dae1b09b4cde127de6` | `promo-v3_2_1-ko.mp4`(4:12 · 19.84 MiB) — 홍보관 3] 기업홍보영상 KO |
 | 04 | `BIOFARMER-720p-04-promo-en.zip` | 25,290,652 B (24.12 MiB) | `0768813d20951421abc69c5bfa01f01468b5e1cb20bf581fcd3d420893136da1` | `promo-v3_2-en.mp4`(4:32 · 24.12 MiB) — 3] EN |
@@ -106,7 +106,7 @@ BIOFARMER 글로벌 홈페이지(https://bio-farmer.kr)의 배포용 완본 파�
 - 정적(ZIP-01 132파일): 탭 `01 홍보관` `02 철학·기술` `03 제품 10종` `04 현장 실증` `05 FAQ·문의` · 패널 5개 · **`개요`·`정책·경제성`·`6대 병목`·`M1` 문자열 0** · `app.js` `TAB_IDS = ['media','science','products','field','contact']` · `.statline` = `곡물자급률 22.2% · 식량자급률 49.0% (2023)` · `<video>` 23 · `<track>` 25 · `.vp-bar` 23 · CC 버튼 23(기본 ON 0) · 현장 실증 다큐 v3.2(6:26/6:35) 유지 · ZIP-10/11/12/13 구성원 = `website/` 1:1 SHA256 일치 · ZIP-02~09·12~14 SHA256 10/10 그대로.
 - Playwright(`work/biofarmer/_5tab-qa-2026-12-29/qa_5tab.py` → `qa-report.json`): 1440×900·390×844×KO/EN — 5탭 클릭 시 보이는 패널 1개, 가로 넘침 0, `.vp-bar` 겹침 **0px**, 네이티브 controls 0, 영상 23, CC 23(켜짐 0), 현장 실증 6:26(=386.07s)/6:35(=395.83s) 재생 0:30 지점 `textTracks` `disabled` → 번인 자막 1줄 · CC 클릭 시 showing 1큐 → 다시 OFF · 피로힘 새 공식 통 영상 `prod-recovery.mp4` 0:55 재생 · 깨진 이미지 0 · 콘솔/페이지/HTTP 오류 0.
 - 스크린샷: `work/biofarmer/_5tab-qa-2026-12-29/shots/PC1440_파머_5탭_상단.png` · `PC1440_파머_04_현장실증_v3.2_유지.png` · `PC1440_파머_04_현장실증_재생중.png` · `PC1440_파머_03_제품10종_피로힘.png` · `MOB390_파머_5탭_상단.png` · `MOB390_파머_04_현장실증.png`.
-- GitHub `v2026.12.28-720p` ZIP-01·10·11 `--clobber` 재업로드 후 비로그인 `curl -sL` **HTTP 200** · 익명 다운로드 **SHA256 3/3 일치** (`e1e51f97…41ed9` · `4cfd19a1…a5b` · `5dc6bdc4…ebd`) · ZIP-12/13 은 v3.2 크기(44,629,587 / 46,707,155 B) 그대로. 미니앱 `967d62a0-aabf-46c6-8ae8-eccbf395755f` 갱신 완료.
+- GitHub `v2026.12.28-720p` ZIP-01·10·11 `--clobber` 재업로드 후 비로그인 `curl -sL` **HTTP 200** · 익명 다운로드 **SHA256 3/3 일치** (`7100566c…76d98` · `4cfd19a1…a5b` · `5dc6bdc4…ebd`) · ZIP-12/13 은 v3.2 크기(44,629,587 / 46,707,155 B) 그대로. 미니앱 `967d62a0-aabf-46c6-8ae8-eccbf395755f` 갱신 완료.
 
 ## 이전 릴리즈 (백업 — 그대로 보존 · 손대지 않음)
 
