@@ -8,15 +8,23 @@ BIOFARMER 글로벌 홈페이지(https://bio-farmer.kr)의 배포용 완본 파�
 1. 아래 **v2026.12.28-720p ZIP 14개**를 모두 내려받아 **`/www` 폴더 안에 그대로 압축 해제**합니다. (각 ZIP은 사이트 루트 기준 상대 경로 — `index.html`, `assets/…` — 로 풀려서 겹치는 폴더 없이 `/www`가 곧바로 사이트 루트가 됩니다.)
 2. **끝!** — 조각 분할 파일도, `MERGE-*.bat` 배치 파일도 **없습니다**. 압축 해제만 하면 바로 완료됩니다.
 
-> - 모든 영상이 **단일 MP4 · 최대 44.54 MiB** — 23편 전부 50 MiB 이하라 합치기 작업이 필요 없습니다.
+> - 모든 영상이 **단일 MP4 · 최대 49.68 MiB** — 23편 전부 50 MiB 이하라 합치기 작업이 필요 없습니다.
+> - **2026-12-30 갱신**: 이미 12-29 이전 버전을 올리셨다면 **`ZIP-01` · `ZIP-12` · `ZIP-13` 3개만** 새로 받아 덮어쓰면 됩니다(`ZIP-02~11` · `ZIP-14`는 바이트 그대로 — SHA256 동일). 새로 배포하면 14개 전부를 `/www`에 풀면 됩니다.
 > - **SEO 소유확인 파일 3종**은 01 ZIP 루트에 들어 있어 `/www` 루트에 그대로 풀립니다 — `https://bio-farmer.kr/googlea01f797052bb2440.html` · `/BingSiteAuth.xml` · `/f65d46d4b3372d5f11ca562e2e2128c4.txt`.
 > - 1080p HD 판(904 MiB · 19 ZIP · MERGE 2개)은 백업 릴리즈 **`v2026.12.28-HD`** 에 그대로 보존되어 있습니다(손대지 않음).
 
-## 릴리즈 v2026.12.28-720p (2026-12-28 · ZIP-01·12·13 2026-12-29 6차 갱신) — 전체 23편 1280×720 웹 HD(720p) · 트래픽 −60% · 전 영상 외부 재생 바(안 겹침) · 이중 자막(CC 강제 켜짐) 수정 · 전 영상 포스터 23장 개별 교체(8K 마스터) · 공식 고정 워드마크 로고 BIOFARMER® · 5탭 다이어트 · 제품 공식 통 8편 교체 · 현장 실증 다큐 v4.1(KO 8:01 · EN 8:13)
+## 2026-12-30 갱신 — 새 공식 병기형 `BIOFARMER®` 로고 전체 적용 + `field-evidence` KO/EN 엔딩 로고 교체
+
+- **새 공식 병기형 `BIOFARMER®` 로고**(딥 포레스트 그린 `BIOFARMER®` + 하단 `보현채우미(주) 바이오파머 사업부`, 1895×431 투명 PNG): `assets/img/logo-biofarmer-official.png` **90,203 B** · `logo-biofarmer-official-white.png` **69,818 B**(짙은 초록 푸터용 화이트 녹아웃) — 헤더·푸터·모바일·JSON-LD `Organization.logo`·미니앱. 상위 `보현채우미(주) 환경의 약속 CIRCLE 100%` 공식 CI는 그대로.
+- **`04 현장 실증` 대표 다큐 2편 엔딩 흰 카드 로고 교체**: `field-evidence-ko.mp4` 8:01.57 (481.57 s) · **52,026,924 B (49.62 MiB)** / `field-evidence-en.mp4` 8:13.73 (493.73 s) · **52,091,983 B (49.68 MiB)** — 본편 내용·내레이션·오디오(패킷 MD5 비트 단위 동일)·길이·자막 4개 파일·720p 규격은 그대로, 엔딩 구간만 재인코딩(구본 대비 PSNR 40.6~44.5 dB).
+- **바뀐 ZIP은 3개**: `ZIP-01`(20,965,196 B · `f69e0e7f…ffc738`) · `ZIP-12`(52,027,090 B · `3a184184…e89f96`) · `ZIP-13`(52,092,149 B · `2b946b9b…78391e6a9`) · `ZIP-02~11` · `ZIP-14` 바이트 동일.
+- 검증: 새 로고 Playwright **46/46 PASS**(7뷰포트 × KO/EN + 미니앱 · 콘솔 0 · HTTP 오류 0 · 깨진 이미지 0 · 구 로고 0 · 가로 넘침 0 · 5탭 유지 · `.vp-bar` 23개 겹침 0px) · ZIP 14개 `testzip` OK · GitHub 업로드 후 원격 자산 14/14 SHA256 일치.
+
+## 릴리즈 v2026.12.28-720p (2026-12-28 · ZIP-01·12·13 2026-12-30 새 공식 병기형 로고 갱신) — 전체 23편 1280×720 웹 HD(720p) · 트래픽 −60% · 전 영상 외부 재생 바(안 겹침) · 이중 자막(CC 강제 켜짐) 수정 · 전 영상 포스터 23장 개별 교체(8K 마스터) · 공식 고정 워드마크 로고 BIOFARMER® · 5탭 다이어트 · 제품 공식 통 8편 교체 · 현장 실증 다큐 v4.1(KO 8:01 · EN 8:13)
 
 - Release 페이지: https://github.com/bio-steel/bio-farmer-deploy/releases/tag/v2026.12.28-720p
-- ZIP **14개** 합계: **403,479,502 B (384.79 MiB)** / 압축 해제 후 사이트 **404,170,391 B (385.45 MiB) · 155파일** (MP4 23편 382,581,629 B = 364.86 MiB + 이미지·CSS·JS·자막·문서 21,588,762 B = 20.59 MiB; 그중 포스터 23장 = 5.55 MiB · 8K 마스터 7680×4320에서 1280×720 q84로 내림 · 공식 로고 PNG 2장 89,706 B)
-- 기존 1080p HD(930,138,358 B = 887.05 MiB) 대비 **−58.9%** · 평균 770 kbps · 파일별 최대 **52,109,611 B (49.70 MiB · `field-evidence-en.mp4`)** · 23편 전부 ≤ 50 MiB → **조각 분할·MERGE 스크립트 0개**
+- ZIP **14개** 합계: **403,530,491 B (384.84 MiB)** / 압축 해제 후 사이트 **404,230,779 B (385.50 MiB) · 155파일** (MP4 23편 382,561,717 B = 364.84 MiB + 이미지·CSS·JS·자막·문서 21,669,062 B = 20.67 MiB; 그중 포스터 23장 = 5.55 MiB · 8K 마스터 7680×4320에서 1280×720 q84로 내림 · 공식 병기형 로고 PNG 2장 160,021 B)
+- 기존 1080p HD(930,138,358 B = 887.05 MiB) 대비 **−56.6%** · 파일별 최대 **52,091,983 B (49.68 MiB · `field-evidence-en.mp4`)** · 23편 전부 ≤ 50 MiB → **조각 분할·MERGE 스크립트 0개**
 - **인코딩 사양**(각 1080p 마스터에서 재인코딩 · 업스케일 없음 · 기존 200 kbps 채팅본 아님):
   `libx264 preset slow · CRF 24 · maxrate 1200k · bufsize 2400k · High@L3.1 · yuv420p · g=60 · scale=1280:720:flags=lanczos · bt709 · color_range tv` + `AAC-LC 96k 48kHz 스테레오` + `+faststart`
 - **화질**: 마스터(720p 환산) 대비 전체 구간 SSIM **Y 0.9734~0.9914** (field-evidence-ko 0.973561 · field-evidence-en 0.973390 · agri-truth-docu 0.976446) · 1:1 크롭 육안 대조 글씨 선명 확인.
@@ -42,7 +50,7 @@ BIOFARMER 글로벌 홈페이지(https://bio-farmer.kr)의 배포용 완본 파�
 
 | # | ZIP 파일 | 크기 | SHA256 | 들어 있는 내용 |
 |---|---|---|---|---|
-| 01 | `BIOFARMER-720p-01-site-and-images.zip` | **20,894,295 B (19.93 MiB)** | `f8e295798f7e9f0d38a06da3dcac5ab81aee5d50bdc3f7463f97c0127f2d5b41` | `index.html`, `robots.txt`, `sitemap.xml`, `README.md`, `720p-검증기록-2026-12-28.md`, **SEO 소유확인 3종**(`googlea01f797052bb2440.html`·`BingSiteAuth.xml`·`f65d46d4b3372d5f11ca562e2e2128c4.txt`), `assets/css·js·img`(포스터 23장 · **공식 로고 PNG 2장** · `#jangsan-compare` 8장 포함), `assets/media/subs` — **비영상 132개** · **2026-12-29 6차: 현장 실증 다큐 v4.1 메타(8:01/8:13 · PT8M2S/PT8M14S) + v4.1 자막(62큐) + README·기록 갱신(5탭 다이어트·로고·포스터·외부 재생 바·CC 기본 OFF 포함)** |
+| 01 | `BIOFARMER-720p-01-site-and-images.zip` | **20,965,196 B (19.99 MiB)** | `f69e0e7f499833774b51dd400f7ad56efc4e249a2618d9ebdb8b060340ffc738` | `index.html`, `robots.txt`, `sitemap.xml`, `README.md`, `720p-검증기록-2026-12-28.md`, **SEO 소유확인 3종**(`googlea01f797052bb2440.html`·`BingSiteAuth.xml`·`f65d46d4b3372d5f11ca562e2e2128c4.txt`), `assets/css·js·img`(포스터 23장 · **새 공식 병기형 로고 PNG 2장** · `#jangsan-compare` 8장 포함), `assets/media/subs` — **비영상 132개** · **2026-12-30: 새 공식 병기형 `BIOFARMER®` 로고(딥 포레스트 그린 + `보현채우미(주) 바이오파머 사업부`) 헤더·푸터·JSON-LD 전면 적용 + field-evidence KO/EN 엔딩 로고 교체 기록 갱신** |
 | 02 | `BIOFARMER-720p-02-prologue-ko-en.zip` | 24,289,803 B (23.16 MiB) | `4626f116a49e8bbbeae01a0fd67bdf486848fb6d742f1f03182e0cb79c107f07` | `prologue-crisis.mp4`(1:47 · 11.66 MiB) · `prologue-crisis-en.mp4`(1:46 · 11.51 MiB) — 홍보관 1] 0편 KO·EN |
 | 03 | `BIOFARMER-720p-03-promo-ko.zip` | 20,805,530 B (19.84 MiB) | `06f1c0399e4f7f5dbae9e65bbde66da055c57dd8747886dae1b09b4cde127de6` | `promo-v3_2_1-ko.mp4`(4:12 · 19.84 MiB) — 홍보관 3] 기업홍보영상 KO |
 | 04 | `BIOFARMER-720p-04-promo-en.zip` | 25,290,652 B (24.12 MiB) | `0768813d20951421abc69c5bfa01f01468b5e1cb20bf581fcd3d420893136da1` | `promo-v3_2-en.mp4`(4:32 · 24.12 MiB) — 3] EN |
@@ -53,8 +61,8 @@ BIOFARMER 글로벌 홈페이지(https://bio-farmer.kr)의 배포용 완본 파�
 | 09 | `BIOFARMER-720p-09-philosophy-ko-en.zip` | 26,858,105 B (25.61 MiB) | `ef138c9b9ce74f541ae03014709b6a43b945bbb0acbe72be61f5b4c6798aad37` | `philosophy-ko.mp4`(2:12 · 12.60 MiB) · `philosophy-en.mp4`(2:12 · 13.02 MiB) — 02 철학·기술 매니페스토 KO·EN |
 | 10 | `BIOFARMER-720p-10-products-a.zip` | 21,985,721 B (20.97 MiB) | `4cfd19a16a363ab3844ff26a88c5abd472ecfc88d1189316ce77aebc3489da5b` | 제품 1분 영상 5편: `prod-acid` `prod-salt` `prod-water` `prod-guard` `prod-seed` — **5차: 공식 통 교체본(acid·salt·seed) + water·guard 그대로** |
 | 11 | `BIOFARMER-720p-11-products-b.zip` | 21,494,277 B (20.50 MiB) | `5dc6bdc4646c19f8a5e50d57ab5ed60f2c655e3804112889147af6a6e6b17ebd` | 제품 1분 영상 5편: `prod-root` `prod-growth` `prod-leaf` `prod-heading` `prod-recovery` — **5차: 5편 전부 공식 통 교체본** |
-| 12 | `BIOFARMER-720p-12-field-evidence-ko.zip` | **52,029,374 B (49.62 MiB)** | `5d8e3e3c53f6fb694100ecc30c509a05ab15192c8fd9ee515ff3f307560e29c8` | `field-evidence-ko.mp4` — 04 현장 실증 다큐 **v4.1 KO** (8:01 · 14,447f · 49.62 MiB · **단일 파일**) |
-| 13 | `BIOFARMER-720p-13-field-evidence-en.zip` | **52,109,777 B (49.70 MiB)** | `5377bfe9a85bd5810dc47b402beb9a7425ace507b6f2192e0b10d5dde220903b` | `field-evidence-en.mp4` — 04 현장 실증 다큐 **v4.1 EN** (8:13 · 14,812f · 49.70 MiB · **단일 파일**) |
+| 12 | `BIOFARMER-720p-12-field-evidence-ko.zip` | **52,027,090 B (49.62 MiB)** | `3a184184e3fd50e2a50dbd48f8d0c10e70776e8fa954f6f06eb55112e8d89f96` | `field-evidence-ko.mp4` — 04 현장 실증 다큐 **v4.1 KO** (8:01.57 · 14,447f · 49.62 MiB · **2026-12-30 엔딩 로고 새 공식 병기형으로 교체** · **단일 파일**) |
+| 13 | `BIOFARMER-720p-13-field-evidence-en.zip` | **52,092,149 B (49.68 MiB)** | `2b946b9bc7e201c7901289809f594ca5b4b0e5e95fdb7f9d3ef26f738391e6a9` | `field-evidence-en.mp4` — 04 현장 실증 다큐 **v4.1 EN** (8:13.73 · 14,812f · 49.68 MiB · **2026-12-30 엔딩 로고 새 공식 병기형으로 교체** · **단일 파일**) |
 | 14 | `BIOFARMER-720p-14-agri-truth-docu.zip` | 33,739,994 B (32.18 MiB) | `a469620c7c231ba5c227745877380989cd4d0439f1239e14f2c8e77ebb14ca87` | `agri-truth-docu.mp4` — **01 홍보관 2] 탐사 보고서 「땅이 굶고 있다」 (4:30 · KO · 8,097f · 32.18 MiB)** |
 
 샘플 다운로드 직링크 (전부 같은 규칙): `https://github.com/bio-steel/bio-farmer-deploy/releases/download/v2026.12.28-720p/<ZIP 파일명>`
